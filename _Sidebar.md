@@ -1,2 +1,8 @@
 * [[Roadmap]]
-* [[REST API]]
+* [[Architecture]]
+* [[API]]
+
+***
+
+* [[Data Cleaning]]
+* [[Modeling]]
