@@ -1,6 +1,33 @@
-# Data adapters
+# Data I/O
 
-**add-measurement**
-> Adding the measurement
-> Input parameters:
-> * 1
+`add-measurement`
+
+`add-measurement-update`
+
+`add-measurement-no-control`
+
+`get-nodes`
+
+`get-measurement`
+
+`n-get-measurement`
+
+`get-aggregate`
+
+`get-aggregates`
+
+`n-get-aggregates`
+
+`get-current-aggregates`
+
+`n-get-current-aggregates`
+
+## Raw data I/O
+
+`add`
+
+`records`
+
+# Stream Processing Engine
+
+`push-sync-stores`
