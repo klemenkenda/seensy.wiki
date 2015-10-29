@@ -1,3 +1,6 @@
 # Data adapters
 
-> description
+**add-measurement**
+> Adding the measurement
+> Input parameters:
+> * 1
