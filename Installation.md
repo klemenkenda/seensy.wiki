@@ -10,3 +10,7 @@ Send a SIGTERM signal to the instance to start graceful shutdown. You need to wa
 
 ## Running instance on previous state (data)
 Use ```npm restart```.
+
+
+# Testing
+Run ```npm test``` to run unit tests.
