@@ -2,6 +2,9 @@
 
 Just clone the repository with ```git clone http://github.com/klemenkenda/seensy/```. Install all dependencies with ```npm install```. 
 
+## Prerequisites
+Seensy platform requires Node.js to be installed.
+
 ## Running a fresh instance
 Just use ```npm start```.
 
