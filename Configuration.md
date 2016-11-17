@@ -1,11 +1,9 @@
-# Configuration
-
-## Streaming Aggregates
+# Streaming Aggregates
 Streaming aggregates can be configured in ```server/handlers/config.js```. Tick aggregates represent those that can be updated with only one value (for now only EMA - Exponential Moving Averege), buffer aggregates represent those, that need to be calculated based on all values from a moving window.
 
 Aggregates are built from a matrix, representing relevant time windows (```tickTimes``` and ```buffTimes```) and a list of aggregates (```tickAggregates``` and ```bufAggregates```). From the example below we generate 36 aggregates (6 windows and 6 types of aggregates alltogether). Those aggregates are bound to the stores, keeping sensor measurements for separate sensors and get calculated on-the-fly; as the measurements are coming in.
 
-### Tick Aggregates
+## Tick Aggregates
 ```
 // config tick aggregates
 tickTimes = [
@@ -23,7 +21,7 @@ tickAggregates = [
 ```
 
 
-### Buffer Aggregates
+## Buffer Aggregates
 ```
 // config winbuff aggregates
 bufTimes = [
