@@ -3,7 +3,8 @@
 ## Streaming Aggregates
 
 ### Tick Aggregates
-```// config tick aggregates
+```
+// config tick aggregates
 tickTimes = [
     { name: "1h", interval: 1 },
     { name: "6h", interval: 6 },
@@ -15,10 +16,13 @@ tickTimes = [
 
 tickAggregates = [
     { name: "ema", type: "ema" }
-];```
+];
+```
+
 
 ### Buffer Aggregates
-```// config winbuff aggregates
+```
+// config winbuff aggregates
 bufTimes = [
     { name: "1h", interval: 1 },
     { name: "6h", interval: 6 },
@@ -34,4 +38,5 @@ bufAggregates = [
     { name: "max", type: "winBufMax" },
     { name: "var", type: "variance" },
     { name: "ma", type: "ma" }
-]```
+]
+```
