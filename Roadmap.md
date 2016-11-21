@@ -1,6 +1,4 @@
-* Data layer optimization
-* Introducing unit tests
-* Basic I/O functions optimization
+* Data layer optimization & migration to MongoDB
+* RabbitMQ/Kafka integration; distributed network of QMiners (multiplexer capabilities)
 * Introduction of new optimized protocol for data input
-* HTTP requests multiplexer / backup instances
 * Archiving and restarting
